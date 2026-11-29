@@ -1,19 +1,23 @@
 # Experiment Case Register
 
-This register distinguishes confirmed case history from missing primary evidence.
+This register separates verified historical notes from primary evidence. A score or topic recovered from an earlier note is not equivalent to having the original prompt and complete model transcript.
 
 | Case | Topic / capability | Recorded score | Model metadata | Evidence status |
 |---|---|---:|---|---|
-| 001 | Business/data interpretation (topic description is incomplete) | 98/100 | Qwen3-0.6B was mentioned; exact run identity/provider unverified | Recovered summary only; provisional |
-| 002 | Not recovered | 99/100 | Product label “3.7 Plus, Thinking” appears in historical notes; exact provider/model unverified | Partial historical note |
-| 003 | Not recovered | 98/100 | Same model as Case 002 was reported, exact identity unverified | Partial historical note |
-| 004 | Not recovered | 91/100 | Same model as Case 002 was reported, exact identity unverified | Partial historical note; one test-code element missing |
-| 005 | Not recovered | 82/100 | Same model as Case 002 was reported, exact identity unverified | Partial historical note; corrected code missing |
-| 006 | Unknown | — | Unknown | No verifiable record recovered |
-| 007 | Unknown | — | Unknown | No verifiable record recovered |
-| 008 | Unknown | — | Unknown | No verifiable record recovered |
-| 009 | Unknown | — | Unknown | No verifiable record recovered |
-| 010 | Business analytics, numerical interpretation, and causal reasoning | 98/100 (provisional) | Qwen3-0.6B was mentioned in earlier notes; exact identity/provider unverified | Recovered findings; original prompt and raw response unavailable |
-| 011 | Inventory reconciliation, numerical accuracy, and critical reasoning | 89/100 | Unknown | Evaluation details recovered; original response attachment not presently accessible in project evidence |
+| 001 | Arithmetic and business/sustainability reasoning (exact prompt title not recovered) | 98/100 (provisional) | Qwen3-0.6B / Qwen/Qwen3-0.6B mentioned in prior notes; exact provider/run/settings unverified | Recovered summary only; arithmetic reportedly passed; sustainability reasoning reportedly overstated |
+| 002 | Unknown | 99/100 | “3.7 Plus, Thinking” label appears in historical notes; exact provider/model unverified | Score and label only; topic, prompt, response and score breakdown not recovered |
+| 003 | Unknown | 98/100 | Reported as same model as Case 002; exact identity unverified | Score/model relation only; topic, prompt, response and score breakdown not recovered |
+| 004 | Unknown | 91/100 | Reported as same model as Case 002; exact identity unverified | Partial note says one third test-code element was missing; topic and primary evidence not recovered |
+| 005 | Unknown | 82/100 | Reported as same model as Case 002; exact identity unverified | Partial note says corrected code was missing; topic and primary evidence not recovered |
+| 006 | Unknown | — | Unknown | No verifiable case-specific record recovered |
+| 007 | Unknown | — | Unknown | No verifiable case-specific record recovered |
+| 008 | Unknown | — | Unknown | No verifiable case-specific record recovered |
+| 009 | Unknown | — | Unknown | No verifiable case-specific record recovered |
+| 010 | Business analytics, numerical interpretation, and causal reasoning | 98/100 (provisional) | Qwen3-0.6B mentioned in earlier notes; exact identity/provider/run unverified | Task data and findings recovered; exact prompt and complete raw response unavailable |
+| 011 | Inventory reconciliation, numerical accuracy, and critical reasoning | 89/100 | Unknown | Task data, detailed assessment and score breakdown recovered; original response attachment not currently accessible |
 
-**Important:** The Case 001 and Case 010 notes are separate historical entries. Their similarities do not establish that they are the same experiment. Cases 002–005 are not assigned invented topics. Cases 006–009 remain placeholders until original evidence or reliable case notes are recovered.
+**Important distinctions**
+- Cases 001 and 010 are separate historical entries. Similarity in their arithmetic/business themes does not establish they are the same experiment.
+- Cases 002–005 do not have recovered topic descriptions. Do not assign topics based on guesses.
+- Cases 006–009 remain unverified placeholders. No prompts, responses, scores, or topics have been reconstructed for them.
+- Cases 010–011 have detailed reports, but the reports explicitly state their evidence limitations.
