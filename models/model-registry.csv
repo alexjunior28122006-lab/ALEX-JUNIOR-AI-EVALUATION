@@ -1,0 +1,4 @@
+model_label,provider,version_or_mode,cases,verification_status,notes
+Qwen3-0.6B,Unverified,Unverified,001;010,Unverified historical reference,Do not treat as confirmed exact run identity
+3.7 Plus,Thinking mode mentioned; provider unverified,Unverified,002;003;004;005,Unverified historical reference,Case 003-005 described as same model as Case 002
+Unknown,Unknown,Unknown,011,Unknown,Model metadata not present in recovered evidence
