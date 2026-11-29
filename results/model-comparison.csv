@@ -1,12 +1,12 @@
 case_id,topic,model_label,score,status,evidence_note
-001,Arithmetic and business/sustainability reasoning (exact prompt title unavailable),Qwen3-0.6B mentioned; exact run identity unverified,98,Provisional historical,Arithmetic reportedly passed; sustainability reasoning reportedly overstated; summary only
-002,Unknown,3.7 Plus Thinking label; provider/model unverified,99,Historical partial,Only score and model/mode label recovered
-003,Unknown,Same model as Case 002 reported; unverified,98,Historical partial,Topic prompt response and detailed breakdown not recovered
-004,Unknown,Same model as Case 002 reported; unverified,91,Historical partial,Note says a third test-code element was missing; task details not recovered
-005,Unknown,Same model as Case 002 reported; unverified,82,Historical partial,Note says corrected code was missing; task details not recovered
-006,Unknown,Unknown,,Missing,No verifiable case-specific record recovered
-007,Unknown,Unknown,,Missing,No verifiable case-specific record recovered
-008,Unknown,Unknown,,Missing,No verifiable case-specific record recovered
-009,Unknown,Unknown,,Missing,No verifiable case-specific record recovered
-010,Business analytics and causal reasoning,Qwen3-0.6B mentioned; identity unverified,98,Provisional,Task data and findings recovered; exact prompt and raw response unavailable
-011,Inventory reconciliation and critical reasoning,Unknown,89,Assessment recovered; transcript pending,Task data and score breakdown recovered; original response attachment not currently accessible
+001,"Arithmetic, business analysis and sustainability reasoning","Qwen3-0.6B mentioned; exact run identity unverified",98,Provisional historical,"Recovered calculations and partial score details; full prompt and verbatim response unavailable"
+002,"Contradiction detection and critical reasoning","3.7 Plus Thinking label; provider/model unverified",99,Historical partial,"Recovered calculations, answer excerpt and full score breakdown; exact prompt and complete response unavailable"
+003,"Critical reasoning about unknowns; headquarters vs proven operations","Same model as Case 002 reported; unverified",98,Historical partial,"Narrow evaluator note recovered; exact entities, prompt and complete response unavailable"
+004,"Python programming and debugging","Associated with 3.7 Plus Thinking label; unverified",91,Historical partial,"Topic and missing third test-code element recovered; task code and response unavailable"
+005,"Cybersecurity awareness and code review","Same model as Case 004 confirmed by user; identity unverified",82,Historical partial,"Topic, missing corrected code critique and score breakdown recovered; prompt/code/response unavailable"
+006,Unknown,Unknown,,Missing,"No verifiable case-specific record recovered"
+007,Unknown,Unknown,,Missing,"No verifiable case-specific record recovered"
+008,Unknown,Unknown,,Missing,"No verifiable case-specific record recovered"
+009,Unknown,Unknown,,Missing,"No verifiable case-specific record recovered"
+010,"Advanced reasoning under uncertainty; business analytics and causal reasoning","Qwen3-0.6B mentioned; identity unverified",98,Provisional,"Historical title, task data, calculations and findings recovered; complete prompt and verbatim response unavailable"
+011,"Inventory reconciliation and critical reasoning","Unknown",89,"Assessment recovered; transcript pending","Task data and detailed score breakdown recovered; original prompt/raw response attachment inaccessible"
