@@ -1,0 +1,12 @@
+case_id,topic,model_label,score,status,evidence_note
+001,Business/data interpretation (incomplete description),Qwen3-0.6B mentioned; identity unverified,98,Provisional,Recovered summary only
+002,Unknown,3.7 Plus Thinking label; provider/model unverified,99,Historical partial,Prompt and response not recovered
+003,Unknown,Same model as Case 002 reported; unverified,98,Historical partial,Prompt and response not recovered
+004,Unknown,Same model as Case 002 reported; unverified,91,Historical partial,Third test-code element missing
+005,Unknown,Same model as Case 002 reported; unverified,82,Historical partial,Corrected code and response missing
+006,Unknown,Unknown,,Missing,No verifiable record recovered
+007,Unknown,Unknown,,Missing,No verifiable record recovered
+008,Unknown,Unknown,,Missing,No verifiable record recovered
+009,Unknown,Unknown,,Missing,No verifiable record recovered
+010,Business analytics and causal reasoning,Qwen3-0.6B mentioned; identity unverified,98,Provisional,Prompt and raw response unavailable
+011,Inventory reconciliation and critical reasoning,Unknown,89,Evaluated; transcript pending,Original response attachment not currently accessible
